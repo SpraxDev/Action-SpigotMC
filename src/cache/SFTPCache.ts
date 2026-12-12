@@ -70,7 +70,6 @@ export default class SFTPCache {
         port: this.port,
         username: this.username,
         privateKey: this.privateKey,
-        retries: 0,
         hostVerifier: (key: Buffer) => {
           const expectedHostKeyHash = this.expectedHostKey?.split(' ')[1];
           return expectedHostKeyHash == null || key.toString('base64') === expectedHostKeyHash;
