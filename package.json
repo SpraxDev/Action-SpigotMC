@@ -39,7 +39,7 @@
     "async": "^3.2.6",
     "fs-extra": "^11.4.1",
     "n-readlines": "^3.4.1",
-    "ssh2-sftp-client": "^12.1.1",
+    "ssh2-sftp-client": "^13.0.1",
     "tar": "^8.1.7",
     "xml-js": "^1.6.11"
   },
